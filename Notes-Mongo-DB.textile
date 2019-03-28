@@ -13,3 +13,15 @@ works on the concept of collection and document.
 a collection is a group of MongoDB documents.  collection = documents
 collections  do not enforce a schema (documents within a collection can have different fields)
 A document is a set of key-value pairs.
+
+
+RDBMS	          MongoDB
+-----             ---------
+Database	  Database
+Table	          Collection
+Tuple/Row	  Document
+Column	          Field
+join	          embedded documents
+primary key	  primary key (Default key _id provided by MongoDB)
+
+
