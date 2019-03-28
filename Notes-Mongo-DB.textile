@@ -1,15 +1,15 @@
 SQL :
-ACID - atomacity concurrence isolation durability (RDBMS)
-priorities - structure of db
-No SQL : (BIG DATA)
-Priorities - speed, distubute data acreoss nodes(avoid single point failure), Relaxation on schema structure redendancy rules etc
-faster, scalability, new computing environiments (with internet), normalization is not needed as we have enough storage for cheap now a days.
-4 types : graph, key-value, document (mongo db), column family (cassandra)
-3 factors : consistency (identical results irrespective of the node that is queryed), availability(can the cluster respond to high read write volumes), partition tolerence (can cluster still available when part of cluster fails) 
+ACID - atomicity concurrence isolation durability (RDBMS)
+priorities - the structure of DB
+No SQL : (BIGDATA)
+Priorities - speed, distribute data across nodes(avoid single point failure), Relaxation on schema structure redundancy rules, etc
+faster, scalability, new computing environments (with internet), normalization is not needed as we have enough storage for cheap nowadays.
+4 types: graph, key-value, document (Mongo DB), column family (Cassandra)
+3 factors: consistency (identical results irrespective of the node that is queried), availability(can the cluster respond to high read-write volumes), partition tolerance (can cluster still available when part of the cluster fails) 
 INTRO MongoDB :
-open source, document based NoSQL database.
+open source, document-based NoSQL database.
 high performance and availability, ease scalability.
 works on the concept of collection and document.
-collection is a group of MongoDb documents.  collection = documents
+a collection is a group of MongoDB documents.  collection = documents
 collections  do not enforce a schema (documents within a collection can have different fields)
 A document is a set of key-value pairs.
